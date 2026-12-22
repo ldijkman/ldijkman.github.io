@@ -21,7 +21,9 @@ Free Android app (minSdk 9, Android 2.3 and newer, about 85 KB) that turns an ol
 - [Source code and readme](https://github.com/ldijkman/camerastream)
 - [Full llms.txt for Camera Stream](https://github.com/ldijkman/camerastream/blob/master/llms.txt)
 
-## Electra
+## Electra (old project)
+
+Old project: Lubèrth no longer works on it.
 
 An ESP8266 Wi-Fi relay with a TFT touch screen and mDNS, for timed lights and automatic garden watering. Hardware design on EasyEDA / OSHWLab. Electra switches mains voltage: handle it with care.
 
