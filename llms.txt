@@ -12,6 +12,15 @@ Free, open-source (GPL-3.0) Android app to find, switch and schedule Tasmota and
 - [Source code and readme](https://github.com/ldijkman/Tasmota-android-test)
 - [Download the latest APK](https://github.com/ldijkman/Tasmota-android-test/releases/latest/download/PlafondLED.apk)
 
+## Camera Stream
+
+Free Android app (minSdk 9, Android 2.3 and newer, about 85 KB) that turns an old phone into a live MJPEG camera on the home Wi-Fi, with optional sound for a baby camera. No cloud, no account, no ads. Fork of CameraServe (Sasha Kotlyar, ISC).
+
+- [Download the newest APK](https://github.com/ldijkman/camerastream/releases/latest/download/CameraStream.apk) (also the big green button at the top of https://ldijkman.github.io/, a short address to type on an old phone)
+- [Simple download page for old phones](https://ldijkman.github.io/camerastream/)
+- [Source code and readme](https://github.com/ldijkman/camerastream)
+- [Full llms.txt for Camera Stream](https://github.com/ldijkman/camerastream/blob/master/llms.txt)
+
 ## Electra
 
 An ESP8266 Wi-Fi relay with a TFT touch screen and mDNS, for timed lights and automatic garden watering. Hardware design on EasyEDA / OSHWLab. Electra switches mains voltage: handle it with care.
