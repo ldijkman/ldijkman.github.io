@@ -21,6 +21,16 @@ Free Android app (minSdk 9, Android 2.3 and newer, about 85 KB) that turns an ol
 - [Source code and readme](https://github.com/ldijkman/camerastream)
 - [Full llms.txt for Camera Stream](https://github.com/ldijkman/camerastream/blob/master/llms.txt)
 
+## Scan & Control on a PC (and house server)
+
+The same app on Windows, Linux, Mac or a Raspberry Pi (Python standard library only, or a Windows .exe). With `--lan` it becomes the house server: phones in the house open it in a browser with a PIN and share one setup; the house log and WiZ schedules run there. Tested on Linux Mint, Windows 11 and a Raspberry Pi; Mac not tested yet.
+
+- [Windows 10/11 (.exe)](https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/ScanControl.exe)
+- [Linux / Mac / Pi (scan-control.py)](https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/scan-control.py)
+- [Windows 7 32-bit (.exe)](https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/ScanControl-win7-32bit.exe)
+- [Raspberry Pi guide](https://ldijkman.github.io/Tasmota-android-test/nerd.html#raspberry-pi)
+- [More info](https://ldijkman.github.io/Tasmota-android-test/nerd.html#pc-version)
+
 ## Electra (old project)
 
 Old project: Lubèrth no longer works on it, but he learned a lot from it that is useful in today’s projects.

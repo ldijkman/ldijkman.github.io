@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dirk Lubèrth Dijkman: home automation projects</title>
-<meta name="description" content="Open-source home automation projects by Dirk Lubèrth Dijkman: Tasmota Scan &amp; Control, a free Android app for Tasmota switches, Camera Stream (an old phone as camera), and Electra, an ESP8266 touch screen Wi-Fi relay.">
+<meta name="description" content="Open-source home automation projects by Dirk Lubèrth Dijkman: Tasmota Scan &amp; Control, a free Android app for Tasmota switches, Camera Stream (an old phone as camera), the PC version and house server, and Electra, an ESP8266 touch screen Wi-Fi relay.">
 <link rel="canonical" href="https://ldijkman.github.io/">
 <meta name="theme-color" content="#0e1525">
 <meta property="og:type" content="website">
@@ -49,6 +49,10 @@ header p{color:var(--muted);font-size:1.2rem;max-width:56ch;margin:18px 0 0}
 .proj p{color:var(--muted);margin:12px 0 0;max-width:54ch}
 .proj img{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid var(--line)}
 .warn{color:#ff8a80!important}
+.pcv{border-color:#4a3818}
+.pcv h2{color:var(--amber)}
+.cmd{font-size:.9rem!important}
+.cmd code{display:block;margin-top:6px;padding:8px 10px;border-radius:8px;background:#05080f;color:#3ddc84;font-size:.82rem;overflow-wrap:anywhere}
 .oldtag{display:inline-block;margin:0 0 12px!important;padding:5px 12px;border-radius:10px;background:#3a2a10;border:1.5px solid var(--amber);color:var(--amber)!important;font-weight:700;font-size:.95rem}
 .oldbar{display:block;margin:0 0 22px;padding:14px 18px;border-radius:14px;background:#3ddc84;color:#062b14;font-weight:700;text-decoration:none;font-size:1.15rem;line-height:1.3}
 .oldbar small{display:block;font-weight:400;font-size:.9rem}
@@ -110,6 +114,24 @@ footer a{color:var(--muted)}
         </div>
       </div>
       <div class="qrbox"><img class="bigqr" data-cap="Camera Stream: newest APK" src="/Tasmota-android-test/img/qr-cs-apk.png" alt="QR code: download the newest CameraStream.apk" width="200" height="200" loading="lazy">Scan with the old phone<br>to download the newest version<br><small>Tap the code to make it big</small></div>
+    </section>
+
+    <section class="proj pcv" id="pc-version" aria-labelledby="pc">
+      <div>
+        <h2 id="pc">Scan &amp; Control on a PC</h2>
+        <p>The same app in a window on Windows, Linux, Mac or a Raspberry Pi: one small program that finds and switches your Tasmota, Shelly, Hue, IKEA and WiZ devices.</p>
+        <p>🏠 Start it as <b>house server</b> and every phone in the house, iPhones too, opens it in the browser with a PIN and shares one setup. On a Pi it runs day and night, so the house log and WiZ schedules keep working with your phone off.</p>
+        <p class="tag">Linux ✓ · Windows 11 ✓ · Raspberry Pi ✓ · Mac: testers wanted</p>
+        <div class="btns">
+          <a class="btn mainb" href="https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/ScanControl.exe">📥 Windows 10/11</a>
+          <a class="btn" href="https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/scan-control.py">📥 Linux / Mac / Pi</a>
+          <a class="btn" href="https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/ScanControl-win7-32bit.exe">Windows 7 (32-bit)</a>
+          <a class="btn" href="/Tasmota-android-test/nerd.html#raspberry-pi">🍓 Raspberry Pi guide</a>
+          <a class="btn" href="/Tasmota-android-test/nerd.html#pc-version">More info</a>
+        </div>
+        <p class="cmd">Linux / Pi: <code>wget -O scan-control.py https://github.com/ldijkman/Tasmota-android-test/releases/download/pc/scan-control.py &amp;&amp; python3 scan-control.py --lan</code></p>
+      </div>
+      <a href="/Tasmota-android-test/img/pi-house-server.jpg"><img src="/Tasmota-android-test/img/pi-house-server.jpg" alt="Scan &amp; Control running on a Raspberry Pi as house server: the app window with tiles and the start screen with the QR code for phones" width="1360" height="768" loading="lazy"></a>
     </section>
 
     <section class="proj" aria-labelledby="el">
